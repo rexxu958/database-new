@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "site": {
+    "name": "XYPHORIA",
+    "description": "Tools, code and innovation.",
+    "maintenance": false
+  },
+  "github": {
+    "owner": "rexxu958",
+    "repository": "database-new",
+    "branch": "main"
+  }
+}
